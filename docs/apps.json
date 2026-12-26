@@ -39,11 +39,11 @@
       "icon": "icons/definka.png",
       "minSdk": 34,
       "release": {
-        "versionCode": 100,
-        "versionName": "0.1.0",
-        "apk": "https://github.com/piotrc33/pjoter-play/releases/download/definka-v0.1.0/definka-0.1.0.apk",
-        "sha256": "ab438589f0ecdb65f6ce250081eb9d41de81e51f7024621b305856023ac1163c",
-        "size": 19575037
+        "versionCode": 200,
+        "versionName": "0.2.0",
+        "apk": "https://github.com/piotrc33/pjoter-play/releases/download/definka-v0.2.0/definka-0.2.0.apk",
+        "sha256": "2a1fd64f7978322d89428cb102e710dd20d8c76417794c13eca7f209f6bf3743",
+        "size": 34860365
       }
     },
     {
