@@ -24,11 +24,11 @@
       "icon": "icons/pedefka.png",
       "minSdk": 34,
       "release": {
-        "versionCode": 600,
-        "versionName": "0.6.0",
-        "apk": "https://github.com/piotrc33/pjoter-play/releases/download/pedefka-v0.6.0/pedefka-0.6.0.apk",
-        "sha256": "7d15fde6f74599620d25c93bebb47c417a05e33b2f3110d5b076194b53cf7232",
-        "size": 3197928
+        "versionCode": 601,
+        "versionName": "0.6.1",
+        "apk": "https://github.com/piotrc33/pjoter-play/releases/download/pedefka-v0.6.1/pedefka-0.6.1.apk",
+        "sha256": "d7ddf561c5875b7a3c42d21acfd9380e30f250b980d5f9f156d18a403793f924",
+        "size": 3216743
       }
     },
     {
